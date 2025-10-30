@@ -1,0 +1,145 @@
+Technological Institute of the Philippines
+Manila
+College of Computer Studies
+
+
+
+
+
+CIT 508-IT21S3 - Object-Oriented Programming
+
+
+“TrainGate “
+— Gym Membership and Transaction Processing System
+
+
+Project Documentation
+
+
+
+Flores, Kurt Ezekiel F. Flores
+
+
+
+First Semester SY 2025-2026
+
+
+
+Submitted to
+(Sir. Jhon Angelo San Andres)
+
+
+
+
+
+
+Table of Contents
+Table of Contents
+Course Objectives …………………………. See syllabus
+Course Outcomes ………………………….. See syllabus
+Project Rationale……………………………
+Introduction about the topic
+Problem statement
+General Problem
+Specific Problems (3 specific problems)
+Proposed solution
+Project Objectives …………………………
+Application of Data Structures and Algorithms and OOP Concepts
+Screenshots (With Descriptions of each frame/applet/window)
+Source Code………………………………….
+Screenshot of Project Explorer in Eclipse Editor ………………………………….
+Student’s Information …………………..
+Reflection or Learning …………………..
+Members Information……………………
+
+
+
+
+
+
+
+
+
+
+Course Objectives
+Throughout this course, students will grasp the fundamentals of Object-Oriented Programming (OOP) and
+learn their practical application across various programming languages. They'll acquire practical skills in
+crafting, handling, and engaging with objects within computer programs. By the course's conclusion, students
+will adeptly comprehend and apply OOP concepts in both modest programs and expansive, real-world
+applications
+Course Outcomes
+Analyze the OOP principles to design robust and scalable applications in Java, leveraging concepts such as inheritance, encapsulation, polymorphism, and abstraction to create well-structured code.
+
+
+Implement advanced Java features such as file handling through streams (text input/output, binary input/output), exception handling, and utilizing the String class for manipulation and regular expressions.
+
+
+Apply OOP concepts seamlessly with Swing components to build sophisticated applications, combining strong coding practices with a graphical interface for user-friendly software development
+
+
+
+Project Rationale
+Introduction about the topic
+Gyms and fitness centers require efficient management systems to handle their daily operations such as member registration, payments, and attendance tracking. Manual tracking or basic spreadsheets often lead to errors, data redundancy, and poor record accuracy. A Transaction Processing System (TPS) can streamline these operations by recording transactions consistently and securely.
+
+TrainGate is a Java GUI-based desktop application designed to automate gym membership and
+transaction management. Built using Java Swing, it features an intuitive graphical user interface for both members and administrators, allowing easy interaction without relying on web technologies.
+
+
+
+
+
+
+
+
+Problem Statement
+General Problem
+Gyms need a desktop-based system that can process membership transactions, attendance records, and payments with accuracy and user-friendly access
+Specific Problems
+Manual handling of memberships and payments causes record inconsistencies and errors.
+Members cannot easily check their active status or transaction history.
+Administrators lack real-time reporting tools for revenue and member attendance.
+Proposed Solution
+TrainGate (GUI Edition) automates gym management processes through a Java Swing-based interface. The system will:
+ - Provide graphical forms for registration, login, and membership management.
+- Record transactions such as membership purchases, renewals, and check-ins using Java collections and file storage.
+- Generate summary reports (daily/weekly/monthly) viewable directly from the interface.
+- Ensure data consistency using OOP design and TPS transaction handling (atomicity and rollback support for failed operations).
+
+Project Objectives
+Objective Statement
+To develop a GUI-based Gym Membership and Transaction Processing System that applies OOP principles and data structures to automate gym operations.
+General Objective
+To design and implement a desktop TPS that manages memberships, payment transactions, and gym check-ins with a graphical user interface built using Java Swing.
+Specific Objectives (S.M.A.R.T.)
+Design an interactive Java Swing GUI for registration, login, and dashboard displays.
+Implement membership management functions using Java collections (HashMap, ArrayList).
+Record all transactions (purchases, renewals, check-ins) and store them in structured files for
+persistence.
+Display transaction reports using table views and generate summaries (revenue and attendance).
+
+
+Application of Data Structures and Algorithms and OOP Concepts
+Data Structures Used
+HashMap<String, Member> — fast access to member profiles via unique IDs.
+ArrayList — stores transaction records (payments, renewals, check-ins).
+LinkedList — maintains chronological logs of attendance.
+Queue — optional for managing waiting lists or pending operations.
+Algorithms Applied
+Searching: member lookup by ID or name using HashMap.
+Sorting: arrange transactions by date or payment amount.
+Aggregation: total computation for income reports and attendance counts.
+Validation: membership status verification before check-ins.
+Justification
+HashMap offers quick lookups essential for real-time GUI response.
+ArrayList efficiently handles dynamically added transactions.
+LinkedList preserves order of check-ins for chronological reporting.
+Queue can simulate processing queues for high-traffic gym hours.
+
+
+
+
+
+
+
+

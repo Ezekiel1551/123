@@ -1,0 +1,12 @@
+src/traingate/models/User.java
+src/traingate/models/Member.java
+src/traingate/models/Admin.java
+src/traingate/models/Transaction.java
+src/traingate/models/MembershipType.java
+src/traingate/gui/LoginFrame.java
+src/traingate/gui/AdminDashboard.java
+src/traingate/gui/MemberDashboard.java
+src/traingate/gui/RegisterMemberFrame.java
+src/traingate/utils/FileHandler.java
+src/traingate/utils/DataManager.java
+src/traingate/main/TrainGateApp.java

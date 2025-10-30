@@ -1,0 +1,2 @@
+TXN00000001,MEM1001,Payment,1500.0,1761786991979,Initial membership payment - Monthly
+TXN00000002,MEM1001,Renewal,15000.0,1761786999902,Membership renewal - Yearly
